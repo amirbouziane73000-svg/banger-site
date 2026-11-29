@@ -1272,3 +1272,34 @@
     background: rgba(16, 16, 16, .97);
   }
 }
+
+/* V12 — Logos officiels adaptés au contraste du fond. */
+.site-header .logo-adaptatif{content:url("assets/logo-banger-sombre.png")}
+@media(min-width:901px){.banger-home-refresh .site-header:not(.is-scrolled) .logo-adaptatif{content:url("assets/logo-banger-clair.png")}}
+.site-header.is-scrolled .logo-adaptatif{content:url("assets/logo-banger-sombre.png")}
+.footer-wordmark img{display:block;width:clamp(125px,15vw,190px);height:auto}
+
+/* V13 — Logo du menu compact, centré avec une marge verticale. */
+.site-header .brand-logo {
+  width: 150px !important;
+  height: 100% !important;
+  max-height: 78px !important;
+  padding: 14px 0 !important;
+  box-sizing: border-box;
+  align-items: center !important;
+}
+.site-header .brand-logo img {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: 50px !important;
+  object-fit: contain !important;
+  object-position: left center !important;
+}
+@media (max-width: 900px) {
+  .site-header .brand-logo { width: 112px !important; padding: 12px 0 !important; max-height: 66px !important; }
+  .site-header .brand-logo img { max-height: 42px !important; }
+}
+
+/* V14 : logo blanc sur la photographie de la page accueil */
+@media(min-width:901px){.banger-home-refresh .site-header:not(.is-scrolled) .logo-adaptatif{content:url("assets/logo-banger-clair.png");filter:drop-shadow(0 1px 3px rgba(0,0,0,.8));}}
+.banger-home-refresh .home-hero-brand img{filter:drop-shadow(0 2px 3px rgba(0,0,0,.65));}
